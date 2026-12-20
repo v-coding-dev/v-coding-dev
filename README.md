@@ -45,7 +45,7 @@
 | **Telegram Media Bot** | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Загрузка видео и аудио с популярных площадок, поиск музыки и конвертация медиафайлов | Python, aiogram, yt-dlp, FFmpeg |
 | **Telegram Circle Bot** | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Конвертация видео в Telegram-кружки и быстрая AI-расшифровка голосовых сообщений | Python, aiogram, FFmpeg, AI STT |
 | **Telegram Horoscope Bot** | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Персональные AI-гороскопы, совместимость и подписочная модель на Telegram Stars | Python, aiogram, AI API, SQLite |
-| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Нумерологический бот с расчётом психоматрицы и автоматической генерацией графических карточек | Java, Maven, TelegramBots API |
+| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Нумерологический бот на Java: графика Матрицы, AI-разбор, PDF-отчёты, совместимость по 2 датам, прогнозы и Telegram Stars | `Java · SQLite · PDFBox · AI API · Stars` |
 | **Telegram Closer Bot** | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Интерактивная игра с вопросами для пар и компаний + AI-генератор карточек | Python, aiogram, AI API, SQLite |
 
 ### Заказать разработку или купить готовое решение
@@ -89,7 +89,7 @@ All bots below are live in production — feel free to open any of them and try 
 | **Telegram Media Bot** | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Multi-platform video/audio downloader and music search bot | Python, aiogram, yt-dlp, FFmpeg |
 | **Telegram Circle Bot** | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Instant video-to-video-note (circle) converter and AI voice transcription | Python, aiogram, FFmpeg, AI STT |
 | **Telegram Horoscope Bot** | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Personalized AI horoscopes, compatibility readings, and Telegram Stars subscriptions | Python, aiogram, AI API, SQLite |
-| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Numerology bot with matrix calculations and automated graphic card generation | Java, Maven, TelegramBots API |
+| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Java numerology bot: Matrix graphics, AI reading, PDF reports, 2-date compatibility, forecasts & Telegram Stars | `Java · SQLite · PDFBox · AI API · Stars` |
 | **Telegram Closer Bot** | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Interactive deep-talk card game for couples and groups with an AI question generator | Python, aiogram, AI API, SQLite |
 
 ### Custom Development & Inquiries
