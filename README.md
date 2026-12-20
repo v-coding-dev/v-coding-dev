@@ -31,7 +31,7 @@
 - **Production ops** — Docker, nginx, PostgreSQL / Redis / SQLite, systemd-сервисы, автобэкапы, деплой и сопровождение на VPS.
 
 **Технологический стек:**
-`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
+`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
 ### Живые демо Telegram-ботов
 
@@ -75,7 +75,7 @@ I'm **ALeX (V Coding)** — a fullstack developer building production-ready Tele
 - **Production Ops** — Docker, nginx, PostgreSQL / Redis / SQLite, systemd services, automated backups, VPS deployment, and ongoing support.
 
 **Tech Stack:**
-`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
+`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
 ### Live Telegram Bot Demos
 
