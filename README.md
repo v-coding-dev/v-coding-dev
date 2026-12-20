@@ -33,20 +33,20 @@
 **Технологический стек:**
 `Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
-### Живые демо Telegram-ботов
+### Публичная витрина и живые демо Telegram-ботов
 
-Все боты ниже работают в продакшене — можно открыть и протестировать интерфейс, скорость работы и сценарии вживую:
+Нажмите на название бота, чтобы открыть подробное описание проекта, или перейдите прямо в Telegram-демо:
 
-| Бот | Демо | Описание | Стек |
+| Проект | Демо | Описание | Стек |
 | :--- | :---: | :--- | :--- |
-| **Telegram Parser Bot** | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Парсер Telegram-каналов и RSS с AI-рерайтом, фильтром рекламы, премодерацией, автопостингом и оплатой (CryptoBot / Stars) | Python, aiogram, Telethon, SQLite |
-| **Telegram Telega Bot** | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI-генератор и массовый публикатор статей в Telegraph с управлением стилями, медиа и подписками | Python, aiogram, Telegraph API, SQLite |
-| **Telegram Planly Bot** | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Персональный планировщик задач, заметок и напоминаний с inline-календарём и гибкими расписаниями | Python, aiogram, APScheduler, SQLite |
-| **Telegram Media Bot** | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Загрузка видео и аудио с популярных площадок, поиск музыки и конвертация медиафайлов | Python, aiogram, yt-dlp, FFmpeg |
-| **Telegram Circle Bot** | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Конвертация видео в Telegram-кружки и быстрая AI-расшифровка голосовых сообщений | Python, aiogram, FFmpeg, AI STT |
-| **Telegram Horoscope Bot** | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Персональные AI-гороскопы, совместимость и подписочная модель на Telegram Stars | Python, aiogram, AI API, SQLite |
-| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Нумерологический бот на Java: графика Матрицы, AI-разбор, PDF-отчёты, совместимость по 2 датам, прогнозы и Telegram Stars | `Java · SQLite · PDFBox · AI API · Stars` |
-| **Telegram Closer Bot** | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Интерактивная игра с вопросами для пар и компаний + AI-генератор карточек | Python, aiogram, AI API, SQLite |
+| [**Telegram Parser Bot**](https://github.com/v-coding-dev/telegram-parser-bot) | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Автоматический парсер Telegram-каналов и RSS-лент с AI-рерайтом, фильтром рекламы, премодерацией и автопостингом. | `Python · aiogram · Telethon · SQLite · AI API · CryptoBot · Telegram Stars` |
+| [**Telegram Telega Bot**](https://github.com/v-coding-dev/telegram-telega-bot) | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI-генератор и массовый публикатор оформленных статей в Telegraph прямо из Telegram. | `Python · aiogram · Telegraph API · SQLite · AI API · CryptoBot` |
+| [**Telegram Planly Bot**](https://github.com/v-coding-dev/telegram-planly-bot) | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Персональный планировщик задач, заметок и напоминаний с интерактивным inline-календарём. | `Python · aiogram · APScheduler · SQLite` |
+| [**Telegram Media Bot**](https://github.com/v-coding-dev/telegram-media-bot) | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Универсальный бот для скачивания видео и аудио с популярных площадок и быстрого поиска музыки. | `Python · aiogram · yt-dlp · FFmpeg · SQLite` |
+| [**Telegram Circle Bot**](https://github.com/v-coding-dev/telegram-circle-bot) | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Мгновенная конвертация любых видео в Telegram-кружки и быстрая AI-расшифровка голосовых сообщений. | `Python · aiogram · FFmpeg · AI Speech-to-Text · SQLite` |
+| [**Telegram Horoscope Bot**](https://github.com/v-coding-dev/telegram-horoscope-bot) | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Персональные AI-гороскопы, разборы совместимости и готовая подписочная модель на Telegram Stars. | `Python · aiogram · AI API · Telegram Stars · SQLite` |
+| [**Telegram Numerolog Bot**](https://github.com/v-coding-dev/telegram-numerolog-bot) | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Нумерологический Telegram-бот на Java: расчёт Матрицы Судьбы с графикой, AI-разбор, PDF-отчёты, совместимость по 2 датам, прогнозы на день/год, SQLite и Telegram Stars. | `Java · Maven · TelegramBots · SQLite · PDFBox · AI API · Telegram Stars` |
+| [**Telegram Closer Bot**](https://github.com/v-coding-dev/telegram-closer-bot) | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Интерактивная игра с вопросами для пар, друзей и компаний с AI-генератором карточек. | `Python · aiogram · AI API · SQLite` |
 
 ### Заказать разработку или купить готовое решение
 
@@ -77,20 +77,20 @@ I'm **ALeX (V Coding)** — a fullstack developer building production-ready Tele
 **Tech Stack:**
 `Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
-### Live Telegram Bot Demos
+### Public Showcase & Live Telegram Bot Demos
 
-All bots below are live in production — feel free to open any of them and try the UX and features directly in Telegram:
+Click any bot name to open its detailed showcase page, or launch the live demo directly in Telegram:
 
-| Bot | Live Demo | Description | Stack |
+| Project | Live Demo | Description | Stack |
 | :--- | :---: | :--- | :--- |
-| **Telegram Parser Bot** | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Automated Telegram & RSS content parser with AI rewriting, ad filtering, pre-moderation, scheduled autoposting, and CryptoBot / Stars billing | Python, aiogram, Telethon, SQLite |
-| **Telegram Telega Bot** | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI article generator and bulk Telegraph publisher with style presets, media handling, and subscriptions | Python, aiogram, Telegraph API, SQLite |
-| **Telegram Planly Bot** | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Personal task, note, and reminder planner with an interactive inline calendar and flexible schedules | Python, aiogram, APScheduler, SQLite |
-| **Telegram Media Bot** | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Multi-platform video/audio downloader and music search bot | Python, aiogram, yt-dlp, FFmpeg |
-| **Telegram Circle Bot** | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Instant video-to-video-note (circle) converter and AI voice transcription | Python, aiogram, FFmpeg, AI STT |
-| **Telegram Horoscope Bot** | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Personalized AI horoscopes, compatibility readings, and Telegram Stars subscriptions | Python, aiogram, AI API, SQLite |
-| **Telegram Numerolog Bot** | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Java numerology bot: Matrix graphics, AI reading, PDF reports, 2-date compatibility, forecasts & Telegram Stars | `Java · SQLite · PDFBox · AI API · Stars` |
-| **Telegram Closer Bot** | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Interactive deep-talk card game for couples and groups with an AI question generator | Python, aiogram, AI API, SQLite |
+| [**Telegram Parser Bot**](https://github.com/v-coding-dev/telegram-parser-bot) | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Automated Telegram channel & RSS feed parser with AI rewriting, ad filtering, pre-moderation, and scheduled autoposting. | `Python · aiogram · Telethon · SQLite · AI API · CryptoBot · Telegram Stars` |
+| [**Telegram Telega Bot**](https://github.com/v-coding-dev/telegram-telega-bot) | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI article generator and bulk Telegraph publisher right inside Telegram. | `Python · aiogram · Telegraph API · SQLite · AI API · CryptoBot` |
+| [**Telegram Planly Bot**](https://github.com/v-coding-dev/telegram-planly-bot) | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Personal task, note, and reminder planner with an interactive inline calendar. | `Python · aiogram · APScheduler · SQLite` |
+| [**Telegram Media Bot**](https://github.com/v-coding-dev/telegram-media-bot) | [@vibe_MEDIAbot](https://t.me/vibe_MEDIAbot) | Multi-platform video & audio downloader with fast music search inside Telegram. | `Python · aiogram · yt-dlp · FFmpeg · SQLite` |
+| [**Telegram Circle Bot**](https://github.com/v-coding-dev/telegram-circle-bot) | [@vibe_CIRCLEbot](https://t.me/vibe_CIRCLEbot) | Instant video-to-video-note (circle) converter and AI voice transcription bot. | `Python · aiogram · FFmpeg · AI Speech-to-Text · SQLite` |
+| [**Telegram Horoscope Bot**](https://github.com/v-coding-dev/telegram-horoscope-bot) | [@vibe_HOROSCOPEbot](https://t.me/vibe_HOROSCOPEbot) | Personalized AI horoscopes, compatibility readings, and Telegram Stars subscriptions. | `Python · aiogram · AI API · Telegram Stars · SQLite` |
+| [**Telegram Numerolog Bot**](https://github.com/v-coding-dev/telegram-numerolog-bot) | [@vibe_NUMEROLOGbot](https://t.me/vibe_NUMEROLOGbot) | Java Telegram numerology bot: Matrix of Destiny graphic cards, AI reading, PDF reports, 2-date compatibility, daily/yearly forecasts, SQLite & Telegram Stars. | `Java · Maven · TelegramBots · SQLite · PDFBox · AI API · Telegram Stars` |
+| [**Telegram Closer Bot**](https://github.com/v-coding-dev/telegram-closer-bot) | [@vibe_CLOSERbot](https://t.me/vibe_CLOSERbot) | Interactive deep-talk card game for couples, friends, and groups with an AI question generator. | `Python · aiogram · AI API · SQLite` |
 
 ### Custom Development & Inquiries
 
