@@ -19,12 +19,19 @@
 
 Я **ALeX (V Coding)** — fullstack-разработчик. Проектирую и запускаю Telegram-ботов, веб-сервисы, AI-автоматизацию и realtime-криптоскринеры **под ключ**: от архитектуры и платёжных интеграций до деплоя на сервер и дальнейшей поддержки.
 
-**Ключевые направления:**
-- **Telegram-боты под ключ** — чистый inline-интерфейс, мультиязычность (RU/EN), подписки, админ-панели, рассылки, интеграции с внешними API и CRM.
-- **Платёжные системы** — Telegram Stars, CryptoBot, ЮKassa и другие шлюзы под задачу.
-- **AI-автоматизация** — генерация и рерайт контента, фильтрация рекламы, расшифровка аудио, персональные ассистенты на базе современных AI-моделей.
-- **Крипто-скринеры и мониторинг** — realtime WebSocket-коллекторы (Binance, Bybit, OKX, BingX и другие биржи с открытым API), алерты по pump/dump, Open Interest, funding и флэтам.
-- **Сайты и веб-продукты** — лендинги, личные кабинеты, админки и интеграция с ботами.
+**Чем буду полезен:**
+- **Realtime crypto-скринеры и сигналы** — WebSocket-коллекторы, фильтры, SSE/ленты, алерты по pump/dump, Open Interest, funding и флэтам, мультибиржа (Binance, Bybit, OKX, BingX и другие биржи с открытым API).
+- **Telegram-боты под ключ** — чистый inline-интерфейс, мультиязычность (RU/EN), подписки, trial/referral, sponsor-gate, админ-панели, рассылки и стабильная доставка алертов.
+- **Userbots, парсинг и медиа-пайплайны** — Telethon / MTProto, мониторинг Telegram-каналов и RSS, автопостинг, `yt-dlp`, FFmpeg / OpenCV, конвертация в кружки (video-notes), расшифровка речи (STT), массовая публикация в Telegraph и генерация графики/PDF.
+- **Современные сайты и веб-продукты** — лендинги, витрины, личные кабинеты и админки под любой бизнес, интегрированные с ботами.
+- **Веб-кабинеты и торговые платформы** — auth, тарифы, история, бэктест/оптимизатор, автоторговля, Pro-UI.
+- **Платежи и коммерция** — подписки, автоматическая выдача доступов, операционка, интеграции Telegram Stars, CryptoBot, ЮKassa и любых других PSP.
+- **AI-слой и автоматизация** — разбор, генерация и рерайт контента, фильтрация рекламы, персональные ассистенты, интеграции с OpenAI API и другими AI-провайдерами.
+- **Доработка чужого кода и форков до продакшена** — аккуратное исправление багов, рефакторинг и запуск без «переписать всё с нуля».
+- **Production ops** — Docker, nginx, PostgreSQL / Redis / SQLite, systemd-сервисы, автобэкапы, деплой и сопровождение на VPS.
+
+**Технологический стек:**
+`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
 ### Живые демо Telegram-ботов
 
@@ -56,12 +63,19 @@
 
 I'm **ALeX (V Coding)** — a fullstack developer building production-ready Telegram bots, AI automation pipelines, realtime crypto screeners, and web products **end-to-end**, from architecture and payment billing to server deployment and ongoing support.
 
-**Core services:**
-- **Turnkey Telegram Bots** — clean inline UI, bilingual RU/EN localization, subscriptions, admin panels, broadcasts, and third-party API/CRM integrations.
-- **Payment Integrations** — Telegram Stars, CryptoBot, YooKassa, and custom payment gateways.
-- **AI Automation** — content generation and rewriting, ad filtering, voice transcription, and LLM-powered assistants.
-- **Crypto Screeners & Monitoring** — realtime WebSocket collectors (Binance, Bybit, OKX, BingX, and other exchanges with an open API) for pump/dump, Open Interest, funding, and consolidation alerts.
-- **Web Products** — modern landing pages, dashboards, user portals, and bot-connected web apps.
+**How I can help:**
+- **Realtime Crypto Screeners & Signals** — WebSocket collectors, custom filters, SSE feeds, pump/dump, Open Interest, funding & consolidation alerts across multiple exchanges (Binance, Bybit, OKX, BingX, and other exchanges with an open API).
+- **Turnkey Telegram Bots** — clean inline UI, bilingual RU/EN localization, subscriptions, trial/referral programs, sponsor-gate, admin panels, broadcasts, and reliable alert delivery.
+- **Userbots, Parsing & Media Pipelines** — Telethon / MTProto, Telegram channel & RSS monitoring, scheduled autoposting, `yt-dlp`, FFmpeg / OpenCV, video-note conversion, speech-to-text (STT), bulk Telegraph publishing, and server-side graphics/PDF reports.
+- **Modern Websites & Web Products** — landing pages, showcases, customer portals, and admin dashboards for any business, connected with Telegram bots.
+- **Web Dashboards & Trading Platforms** — auth, plans, history, backtest/optimizer, automated trading, and Pro-UI.
+- **Payments & Commerce** — subscriptions, automated access provisioning, billing operations, and integrations with Telegram Stars, CryptoBot, YooKassa, and any PSP.
+- **AI Layer & Automation** — analysis, content generation & rewriting, ad filtering, AI assistants, and integrations with OpenAI API and other LLM providers.
+- **Productionizing Existing Code & Forks** — auditing, fixing bugs, refactoring, and shipping existing projects without rewriting everything from scratch.
+- **Production Ops** — Docker, nginx, PostgreSQL / Redis / SQLite, systemd services, automated backups, VPS deployment, and ongoing support.
+
+**Tech Stack:**
+`Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
 ### Live Telegram Bot Demos
 
