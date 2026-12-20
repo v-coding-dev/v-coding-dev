@@ -23,7 +23,7 @@
 - **Telegram-боты под ключ** — чистый inline-интерфейс, мультиязычность (RU/EN), подписки, админ-панели, рассылки, интеграции с внешними API и CRM.
 - **Платёжные системы** — Telegram Stars, CryptoBot, ЮKassa и другие шлюзы под задачу.
 - **AI-автоматизация** — генерация и рерайт контента, фильтрация рекламы, расшифровка аудио, персональные ассистенты на базе современных AI-моделей.
-- **Крипто-скринеры и мониторинг** — realtime WebSocket-коллекторы (Binance, Bybit, OKX, BingX), алерты по pump/dump, Open Interest, funding и флэтам.
+- **Крипто-скринеры и мониторинг** — realtime WebSocket-коллекторы (Binance, Bybit, OKX, BingX и другие биржи с открытым API), алерты по pump/dump, Open Interest, funding и флэтам.
 - **Сайты и веб-продукты** — лендинги, личные кабинеты, админки и интеграция с ботами.
 
 ### Живые демо Telegram-ботов
@@ -60,7 +60,7 @@ I'm **ALeX (V Coding)** — a fullstack developer building production-ready Tele
 - **Turnkey Telegram Bots** — clean inline UI, bilingual RU/EN localization, subscriptions, admin panels, broadcasts, and third-party API/CRM integrations.
 - **Payment Integrations** — Telegram Stars, CryptoBot, YooKassa, and custom payment gateways.
 - **AI Automation** — content generation and rewriting, ad filtering, voice transcription, and LLM-powered assistants.
-- **Crypto Screeners & Monitoring** — realtime WebSocket collectors (Binance, Bybit, OKX, BingX) for pump/dump, Open Interest, funding, and consolidation alerts.
+- **Crypto Screeners & Monitoring** — realtime WebSocket collectors (Binance, Bybit, OKX, BingX, and other exchanges with an open API) for pump/dump, Open Interest, funding, and consolidation alerts.
 - **Web Products** — modern landing pages, dashboards, user portals, and bot-connected web apps.
 
 ### Live Telegram Bot Demos
