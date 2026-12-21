@@ -23,6 +23,7 @@
 - **Realtime crypto-скринеры и сигналы** — WebSocket-коллекторы, фильтры, SSE/ленты, алерты по pump/dump, Open Interest, funding и флэтам, мультибиржа (Binance, Bybit, OKX, BingX и другие биржи с открытым API).
 - **Telegram-боты под ключ** — чистый inline-интерфейс, мультиязычность (RU/EN), подписки, trial/referral, sponsor-gate, админ-панели, рассылки и стабильная доставка алертов.
 - **Userbots, парсинг и медиа-пайплайны** — Telethon / MTProto, мониторинг Telegram-каналов и RSS, автопостинг, `yt-dlp`, FFmpeg / OpenCV, конвертация в кружки (video-notes), расшифровка речи (STT), массовая публикация в Telegraph и генерация графики/PDF.
+- **AI-видео и контент-пайплайны** — нарезка длинных роликов в шортсы, транскрипция, субтитры, кадр и очередь рендера.
 - **Современные сайты и веб-продукты** — лендинги, витрины, личные кабинеты и админки под любой бизнес, интегрированные с ботами.
 - **Веб-кабинеты и торговые платформы** — auth, тарифы, история, бэктест/оптимизатор, автоторговля, Pro-UI.
 - **Платежи и коммерция** — подписки, автоматическая выдача доступов, операционка, интеграции Telegram Stars, CryptoBot, ЮKassa и любых других PSP.
@@ -39,6 +40,7 @@
 
 | Проект | Демо | Описание | Стек |
 | :--- | :---: | :--- | :--- |
+| [**Clipora**](https://github.com/v-coding-dev/Clipora-Shorts) | [кейс](https://v-coding.dev/ru/portfolio/clipora) | AI-студия: длинное видео превращается в вертикальные шортсы с субтитрами, кадром и score. Исходный код в приватном репозитории. | `Next.js · NestJS · Python · Whisper · FFmpeg · PostgreSQL` |
 | [**Crypto Screener**](https://github.com/v-coding-dev/Crypto-Screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime-платформа фьючерсных сигналов: скринеры, кабинет, тестер, оптимизатор, автоторговля и Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 | [**PUMP DUMP Screener**](https://github.com/v-coding-dev/Pump-Dump-Screener) | [@smart_PumpRadarBot](https://t.me/smart_PumpRadarBot) | Telegram-скринер пампов и дампов: сигналы с графиком, фильтры, кабинет и автоторговля. Тарифы скринера и автоторговли настраиваются отдельно. | `Python · aiogram · SQLite · WebSocket · CryptoBot` |
 | [**Open Interest Screener**](https://github.com/v-coding-dev/Open-Interest-Screener) | [@smart_OpenIntBot](https://t.me/smart_OpenIntBot) | Telegram-скринер открытого интереса: сигналы, фильтры, кабинет и автоторговля. Тарифы скринера и автоторговли настраиваются отдельно. | `Python · aiogram · SQLite · CryptoBot` |
@@ -70,6 +72,7 @@ I'm **ALeX (V Coding)** — a fullstack developer building production-ready Tele
 - **Realtime Crypto Screeners & Signals** — WebSocket collectors, custom filters, SSE feeds, pump/dump, Open Interest, funding & consolidation alerts across multiple exchanges (Binance, Bybit, OKX, BingX, and other exchanges with an open API).
 - **Turnkey Telegram Bots** — clean inline UI, bilingual RU/EN localization, subscriptions, trial/referral programs, sponsor-gate, admin panels, broadcasts, and reliable alert delivery.
 - **Userbots, Parsing & Media Pipelines** — Telethon / MTProto, Telegram channel & RSS monitoring, scheduled autoposting, `yt-dlp`, FFmpeg / OpenCV, video-note conversion, speech-to-text (STT), bulk Telegraph publishing, and server-side graphics/PDF reports.
+- **AI Video & Content Pipelines** — long-to-shorts clipping, transcription, captions, framing and a render queue.
 - **Modern Websites & Web Products** — landing pages, showcases, customer portals, and admin dashboards for any business, connected with Telegram bots.
 - **Web Dashboards & Trading Platforms** — auth, plans, history, backtest/optimizer, automated trading, and Pro-UI.
 - **Payments & Commerce** — subscriptions, automated access provisioning, billing operations, and integrations with Telegram Stars, CryptoBot, YooKassa, and any PSP.
@@ -86,6 +89,7 @@ Click any project name to open its detailed showcase page, or launch the live de
 
 | Project | Live Demo | Description | Stack |
 | :--- | :---: | :--- | :--- |
+| [**Clipora**](https://github.com/v-coding-dev/Clipora-Shorts) | [case](https://v-coding.dev/en/portfolio/clipora) | AI studio that turns long videos into captioned vertical shorts with framing and clip score. Source code stays in a private repository. | `Next.js · NestJS · Python · Whisper · FFmpeg · PostgreSQL` |
 | [**Crypto Screener**](https://github.com/v-coding-dev/Crypto-Screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime futures signal platform: screeners, cabinet, backtester, optimizer, auto-trading, and a Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 | [**PUMP DUMP Screener**](https://github.com/v-coding-dev/Pump-Dump-Screener) | [@smart_PumpRadarBot](https://t.me/smart_PumpRadarBot) | Telegram pump and dump screener: chart signals, filters, cabinet and auto-trading. Screener and auto-trading plans can be configured separately. | `Python · aiogram · SQLite · WebSocket · CryptoBot` |
 | [**Open Interest Screener**](https://github.com/v-coding-dev/Open-Interest-Screener) | [@smart_OpenIntBot](https://t.me/smart_OpenIntBot) | Telegram open interest screener: signals, filters, cabinet and auto-trading. Screener and auto-trading plans can be configured separately. | `Python · aiogram · SQLite · CryptoBot` |
