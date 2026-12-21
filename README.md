@@ -33,6 +33,12 @@
 **Технологический стек:**
 `Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
 
+### Живой продукт
+
+| Проект | Сайт / демо | Описание | Стек |
+| :--- | :---: | :--- | :--- |
+| [**CryptoScreener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime-платформа фьючерсных сигналов: скринеры, кабинет, тестер, оптимизатор, автоторговля и Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
+
 ### Публичная витрина и живые демо Telegram-ботов
 
 Нажмите на название бота, чтобы открыть подробное описание проекта, или перейдите прямо в Telegram-демо:
@@ -76,6 +82,12 @@ I'm **ALeX (V Coding)** — a fullstack developer building production-ready Tele
 
 **Tech Stack:**
 `Python` · `Java (Maven)` · `Node.js` · `FastAPI` · `aiogram` · `Telethon` · `Telegram Bot API` · `Telegram Mini Apps` · `React` · `TypeScript` · `Next.js` · `PostgreSQL` · `Redis` · `SQLite` · `WebSocket` · `OpenAI API` · `Whisper` · `FFmpeg` · `Docker` · `nginx` · `Linux / VPS` · `YooKassa / Telegram Stars / CryptoBot + any PSP` · `Binance / Bybit / OKX / BingX + others`
+
+### Live Product
+
+| Project | Site / Demo | Description | Stack |
+| :--- | :---: | :--- | :--- |
+| [**CryptoScreener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime futures signal platform: screeners, cabinet, backtester, optimizer, auto-trading, and a Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 
 ### Public Showcase & Live Telegram Bot Demos
 
