@@ -40,7 +40,7 @@
 
 | Проект | Демо | Описание | Стек |
 | :--- | :---: | :--- | :--- |
-| [**Clipora**](https://github.com/v-coding-dev/Clipora-Shorts) | [clipora.run](https://clipora.run/) · | AI-студия: длинное видео превращается в вертикальные шортсы с субтитрами, кадром и score. Исходный код в приватном репозитории. | `Next.js · NestJS · Python · Whisper · FFmpeg · PostgreSQL` |
+| [**Clipora**](https://github.com/v-coding-dev/Clipora-Shorts) | [clipora.run](https://clipora.run/) | AI-студия: длинное видео превращается в вертикальные шортсы с субтитрами, кадром и score. Исходный код в приватном репозитории. | `Next.js · NestJS · Python · Whisper · FFmpeg · PostgreSQL` |
 | [**Crypto Screener**](https://github.com/v-coding-dev/Crypto-Screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime-платформа фьючерсных сигналов: скринеры, кабинет, тестер, оптимизатор, автоторговля и Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 | [**PUMP DUMP Screener**](https://github.com/v-coding-dev/Pump-Dump-Screener) | [@smart_PumpRadarBot](https://t.me/smart_PumpRadarBot) | Telegram-скринер пампов и дампов: сигналы с графиком, фильтры, кабинет и автоторговля. Тарифы скринера и автоторговли настраиваются отдельно. | `Python · aiogram · SQLite · WebSocket · CryptoBot` |
 | [**Open Interest Screener**](https://github.com/v-coding-dev/Open-Interest-Screener) | [@smart_OpenIntBot](https://t.me/smart_OpenIntBot) | Telegram-скринер открытого интереса: сигналы, фильтры, кабинет и автоторговля. Тарифы скринера и автоторговли настраиваются отдельно. | `Python · aiogram · SQLite · CryptoBot` |
