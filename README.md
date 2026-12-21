@@ -39,7 +39,7 @@
 
 | Проект | Демо | Описание | Стек |
 | :--- | :---: | :--- | :--- |
-| [**CryptoScreener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime-платформа фьючерсных сигналов: скринеры, кабинет, тестер, оптимизатор, автоторговля и Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
+| [**Crypto Screener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime-платформа фьючерсных сигналов: скринеры, кабинет, тестер, оптимизатор, автоторговля и Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 | [**Telegram Parser Bot**](https://github.com/v-coding-dev/telegram-parser-bot) | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Автоматический парсер Telegram-каналов и RSS-лент с AI-рерайтом, фильтром рекламы, премодерацией и автопостингом. | `Python · aiogram · Telethon · SQLite · AI API · CryptoBot · Telegram Stars` |
 | [**Telegram Telega Bot**](https://github.com/v-coding-dev/telegram-telega-bot) | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI-генератор и массовый публикатор оформленных статей в Telegraph прямо из Telegram. | `Python · aiogram · Telegraph API · SQLite · AI API · CryptoBot` |
 | [**Telegram Planly Bot**](https://github.com/v-coding-dev/telegram-planly-bot) | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Персональный планировщик задач, заметок и напоминаний с интерактивным inline-календарём. | `Python · aiogram · APScheduler · SQLite` |
@@ -84,7 +84,7 @@ Click any project name to open its detailed showcase page, or launch the live de
 
 | Project | Live Demo | Description | Stack |
 | :--- | :---: | :--- | :--- |
-| [**CryptoScreener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime futures signal platform: screeners, cabinet, backtester, optimizer, auto-trading, and a Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
+| [**Crypto Screener**](https://github.com/v-coding-dev/crypto-screener) | [crypto-screener.vip](https://crypto-screener.vip) · [@smart_CryptoScreenerBot](https://t.me/smart_CryptoScreenerBot) | Realtime futures signal platform: screeners, cabinet, backtester, optimizer, auto-trading, and a Telegram Mini App. | `Node.js · PostgreSQL · Redis · WebSocket · SSE · Docker · Telegram Mini Apps` |
 | [**Telegram Parser Bot**](https://github.com/v-coding-dev/telegram-parser-bot) | [@vibe_PARSERbot](https://t.me/vibe_PARSERbot) | Automated Telegram channel & RSS feed parser with AI rewriting, ad filtering, pre-moderation, and scheduled autoposting. | `Python · aiogram · Telethon · SQLite · AI API · CryptoBot · Telegram Stars` |
 | [**Telegram Telega Bot**](https://github.com/v-coding-dev/telegram-telega-bot) | [@vibe_TELEGAbot](https://t.me/vibe_TELEGAbot) | AI article generator and bulk Telegraph publisher right inside Telegram. | `Python · aiogram · Telegraph API · SQLite · AI API · CryptoBot` |
 | [**Telegram Planly Bot**](https://github.com/v-coding-dev/telegram-planly-bot) | [@vibe_PLANLYbot](https://t.me/vibe_PLANLYbot) | Personal task, note, and reminder planner with an interactive inline calendar. | `Python · aiogram · APScheduler · SQLite` |
